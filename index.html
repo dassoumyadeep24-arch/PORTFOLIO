@@ -1,0 +1,580 @@
+<title>Soumyadeep Das Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Soumyadeep Das: MBA Business Analytics student, Computer Applications graduate and aspiring Business and Data Analyst with an interest in AI/ML.">
+<meta name="keywords" content="Soumyadeep Das, Business Analytics, MBA, BCA, Data Analyst, AI/ML, Lovely Professional University, portfolio">
+<meta property="og:title" content="Soumyadeep Das | Business Analytics and Technology">
+<meta property="og:description" content="MBA Business Analytics student and Computer Applications graduate, building at the intersection of business, data and AI/ML.">
+<meta property="og:type" content="website">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap">
+<style>
+  /* Layout concept: single-column editorial scroll on a deep navy ground, one electric-blue to violet accent, quiet surfaces, big Sora headings. */
+  :root {
+    --bg: #070b17;
+    --bg-2: #0b1122;
+    --surface: #0f1730;
+    --line: #1c2748;
+    --fg: #f4f6fc;
+    --muted: #9aa6c4;
+    --accent: #5b8cff;
+    --accent-2: #8b7cff;
+    --font-display: "Sora", "Inter", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: dark;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+    z-index: 60; background: var(--bg);
+  }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacing: -0.02em; line-height: 1.12; }
+  .wrap {
+    width: 100%; max-width: 1120px; margin-inline: auto;
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+  .grad-text {
+    background: linear-gradient(100deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .glow {
+    position: absolute; pointer-events: none; border-radius: 9999px; filter: blur(90px); opacity: .22;
+  }
+  .card {
+    background: linear-gradient(180deg, rgba(20,30,62,.55), rgba(12,18,38,.55));
+    border: 1px solid var(--line); border-radius: 18px;
+    transition: border-color .25s ease, transform .25s ease, background .25s ease;
+  }
+  .card:hover { border-color: rgba(91,140,255,.55); transform: translateY(-3px); }
+  .chip {
+    display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; font-size: 13px;
+    color: #dbe3f7; border: 1px solid var(--line); border-radius: 9999px; background: rgba(15,23,48,.7);
+  }
+  .eyebrow {
+    font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 9999px;
+    font-weight: 600; font-size: 15px; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background .2s ease;
+    text-decoration: none; border: 1px solid transparent;
+  }
+  .btn-primary { background: linear-gradient(100deg, var(--accent), var(--accent-2)); color: #05091a; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -10px rgba(91,140,255,.75); }
+  .btn-ghost { color: var(--fg); border-color: #2a376300; background: rgba(255,255,255,.04); border-color: var(--line); }
+  .btn-ghost:hover { border-color: var(--accent); background: rgba(91,140,255,.1); transform: translateY(-2px); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+  .reveal { transform: translateY(14px); transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in { transform: none; }
+  .nav-link { color: var(--muted); font-size: 14px; padding: 6px 10px; border-radius: 9999px; transition: color .2s ease, background .2s ease; text-decoration: none; }
+  .nav-link:hover { color: var(--fg); }
+  .nav-link.active { color: var(--fg); background: rgba(91,140,255,.14); }
+  .tl { position: relative; padding-left: 28px; }
+  .tl::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: -28px; width: 1px; background: linear-gradient(var(--accent), transparent); }
+  .tl:last-child::before { display: none; }
+  .tl-dot { position: absolute; left: 0; top: 8px; width: 13px; height: 13px; border-radius: 9999px; background: var(--bg); border: 2px solid var(--accent); box-shadow: 0 0 0 4px rgba(91,140,255,.15); }
+  .icon-box { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(91,140,255,.12); color: var(--accent); flex: none; }
+  .section { padding-block: 88px; }
+  @media (max-width: 640px) { .section { padding-block: 64px; } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal, .card, .btn { transition: none; }
+    .reveal { transform: none; }
+  }
+</style>
+
+<div id="root">
+  <div style="padding:96px 20px;text-align:center">
+    <h1 style="font-size:40px">Hi, I'm Soumyadeep Das.</h1>
+    <p style="color:#9aa6c4;margin-top:12px">MBA Business Analytics Student | Computer Applications Graduate | Aspiring Business and Data Analyst | AI/ML Enthusiast</p>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script>
+(function () {
+  const { createElement: h, useState, useEffect, useRef } = React;
+  const html = htm.bind(h);
+
+  /* ============================================================
+     CONFIG: edit this block to update your details.
+     Empty values are hidden or shown as "add" prompts automatically.
+     ============================================================ */
+  const CONFIG = {
+    name: "Soumyadeep Das",
+    positioning: "MBA Business Analytics Student | Computer Applications Graduate | Aspiring Business and Data Analyst | AI/ML Enthusiast",
+    email: "dassoumyadeep24@gmail.com",
+    phone: "+91-9903919117",
+    linkedin: "https://www.linkedin.com/in/soumyadeep-das-776834212",
+    cvUrl: "Soumyadeep_Das_CV.pdf",   // keep the PDF in the same folder as index.html
+    photoUrl: "photo.jpg"             // keep the photo in the same folder as index.html
+  };
+
+  const NAV = [
+    ["about", "About"], ["education", "Education"], ["skills", "Skills"],
+    ["experience", "Experience"], ["certifications", "Certifications"],
+    ["projects", "Projects"], ["interests", "Interests"], ["contact", "Contact"]
+  ];
+
+  const EDUCATION = [
+    { icon: "TrendingUp", degree: "Master of Business Administration", field: "Business Analytics", school: "Lovely Professional University, Phagwara, Punjab", years: "2026 – 2028", status: "Currently pursuing",
+      note: "Building a structured foundation in analytics, decision-making and business strategy." },
+    { icon: "GraduationCap", degree: "Bachelor of Computer Applications", field: "BCA", school: "The Heritage Academy", years: "2023 – 2026", status: "Completed",
+      note: "Core grounding in programming, software fundamentals and computational problem solving." }
+  ];
+
+  const SKILLS = [
+    { icon: "Code", title: "Programming Languages", items: ["C", "C++", "Java", "Python"] },
+    { icon: "Target", title: "Analytical Skills", items: ["Analytical fundamentals", "Problem solving", "SQL", "Tableau", "Microsoft Excel"] },
+    { icon: "Cpu", title: "AI/ML Fundamentals", items: ["AI/ML basics", "Applied exposure through internship"] },
+    { icon: "Landmark", title: "Professional Knowledge", items: ["Custody services", "Fund structures", "Private equity", "Hedge funds", "Global Institutional Accounting"] }
+  ];
+
+  const EXPERIENCE = [
+    { icon: "Cpu", org: "Euphoria GenX", role: "AI/ML Intern", tag: "Internship",
+      intro: "Hands-on exposure to how artificial intelligence and machine learning ideas are applied in practice.",
+      points: ["Worked with core AI and Machine Learning concepts in a practical setting.", "Applied analytical thinking to understand and approach problems.", "Strengthened problem-solving habits alongside my programming background."] },
+    { icon: "Landmark", org: "BNY (Bank of New York Mellon)", role: "Custody, Fund Structures and Institutional Accounting Training", tag: "Professional training",
+      intro: "Structured training in the financial services topics that sit behind institutional investing.",
+      points: ["Custody Services", "Fund Structures", "Private Equity", "Hedge Funds", "Global Institutional Accounting (GIA)"] }
+  ];
+
+  const COURSES = [
+    { icon: "Database", title: "Intermediate SQL for Data Scientists", date: "Dec 2026", duration: "4 hrs 4 min",
+      skills: ["SQL", "Data Analysis", "Data Manipulation"], file: "Certificate_Intermediate_SQL.pdf" },
+    { icon: "ChartColumn", title: "Tableau Essential Training", date: "Dec 2026", duration: "4 hrs 43 min",
+      skills: ["Tableau", "Data Visualization", "Data Analytics"], file: "Certificate_Tableau_Essential_Training.pdf" },
+    { icon: "Table", title: "Excel Productivity Tips: Work Faster with Shortcuts, Formulas, and AI", date: "Dec 2026", duration: "37 min",
+      skills: ["Microsoft Excel", "Microsoft Copilot", "AI Productivity"], file: "Certificate_Excel_Productivity.pdf" }
+  ];
+
+  const INTERESTS = [
+    { icon: "Puzzle", title: "Solving problems", text: "I like breaking a messy problem into parts and working through it step by step." },
+    { icon: "Clapperboard", title: "Watching movies", text: "A good story is a good way to switch off and see things from a different angle." },
+    { icon: "Trophy", title: "Playing sports", text: "Sport keeps me active and teaches the value of teamwork and consistency." }
+  ];
+
+  /* ---------- helpers ---------- */
+  function Icon({ name, size = 20, className = "" }) {
+    try {
+      const icons = window.lucide && window.lucide.icons;
+      let node = icons && icons[name];
+      if (node && !Array.isArray(node) && node.iconNode) node = node.iconNode;
+      if (Array.isArray(node)) {
+        return h("svg", {
+          xmlns: "http://www.w3.org/2000/svg", width: size, height: size, viewBox: "0 0 24 24", fill: "none",
+          stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round",
+          className, "aria-hidden": "true"
+        }, node.map(function (n, i) {
+          return Array.isArray(n) && typeof n[0] === "string" ? h(n[0], Object.assign({ key: i }, n[1] || {})) : null;
+        }));
+      }
+    } catch (err) { /* fall through to the empty placeholder */ }
+    return h("span", { style: { display: "inline-block", width: size, height: size }, "aria-hidden": "true" });
+  }
+
+  class Boundary extends React.Component {
+    constructor(p) { super(p); this.state = { err: null }; }
+    static getDerivedStateFromError(e) { return { err: e }; }
+    render() {
+      if (this.state.err) {
+        return h("pre", { style: { padding: 24, color: "#ff9aa2", whiteSpace: "pre-wrap" } },
+          "Something went wrong: " + String((this.state.err && this.state.err.message) || this.state.err));
+      }
+      return this.props.children;
+    }
+  }
+
+  function LinkedInIcon({ size = 20 }) {
+    return html`<svg width=${size} height=${size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>
+    </svg>`;
+  }
+
+  function scrollToId(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  }
+
+  function Reveal({ children, className = "", delay = 0 }) {
+    const ref = useRef(null);
+    useEffect(function () {
+      const el = ref.current;
+      if (!el) return;
+      if (!("IntersectionObserver" in window)) { el.classList.add("in"); return; }
+      const io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      io.observe(el);
+      return function () { io.disconnect(); };
+    }, []);
+    return html`<div ref=${ref} className=${"reveal " + className} style=${{ transitionDelay: delay + "ms" }}>${children}</div>`;
+  }
+
+  function SectionHead({ eyebrow, title, lead }) {
+    return html`<${Reveal} className="mb-12 max-w-2xl">
+      <p className="eyebrow">${eyebrow}</p>
+      <h2 className="mt-3 text-3xl sm:text-4xl font-semibold">${title}</h2>
+      ${lead && html`<p className="mt-4" style=${{ color: "var(--muted)" }}>${lead}</p>`}
+    <//>`;
+  }
+
+  /* ---------- navigation ---------- */
+  function Navbar() {
+    const [active, setActive] = useState("");
+    const [open, setOpen] = useState(false);
+    const [scrolled, setScrolled] = useState(false);
+
+    useEffect(function () {
+      const onScroll = function () { setScrolled(window.scrollY > 12); };
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+      return function () { window.removeEventListener("scroll", onScroll); };
+    }, []);
+
+    useEffect(function () {
+      if (!("IntersectionObserver" in window)) return;
+      const io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+      NAV.forEach(function (n) { const el = document.getElementById(n[0]); if (el) io.observe(el); });
+      return function () { io.disconnect(); };
+    }, []);
+
+    const go = function (id) { return function (e) { e.preventDefault(); setOpen(false); scrollToId(id); }; };
+
+    return html`<header style=${{
+      position: "sticky", top: "env(safe-area-inset-top, 0px)", zIndex: 50,
+      background: scrolled || open ? "rgba(7,11,23,.88)" : "rgba(7,11,23,.55)",
+      backdropFilter: "blur(14px)", WebkitBackdropFilter: "blur(14px)",
+      borderBottom: "1px solid " + (scrolled ? "var(--line)" : "transparent"), transition: "background .25s, border-color .25s"
+    }}>
+      <div className="wrap flex items-center justify-between" style=${{ height: 64 }}>
+        <a href="#top" onClick=${function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}
+           className="flex items-center gap-2" style=${{ textDecoration: "none", color: "var(--fg)" }} aria-label="Back to top">
+          <span className="grad-text" style=${{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20 }}>SD</span>
+          <span className="hidden sm:inline" style=${{ fontSize: 14, color: "var(--muted)" }}>Soumyadeep Das</span>
+        </a>
+        <nav className="hidden lg:flex items-center gap-1" aria-label="Primary">
+          ${NAV.map(function (n) {
+            return html`<a key=${n[0]} href=${"#" + n[0]} onClick=${go(n[0])} className=${"nav-link" + (active === n[0] ? " active" : "")}>${n[1]}</a>`;
+          })}
+        </nav>
+        <button className="lg:hidden" onClick=${function () { setOpen(!open); }} aria-expanded=${open} aria-label="Toggle menu"
+                style=${{ color: "var(--fg)", background: "transparent", border: "1px solid var(--line)", borderRadius: 10, width: 42, height: 42, display: "grid", placeItems: "center", cursor: "pointer" }}>
+          <${Icon} name=${open ? "X" : "Menu"} size=${20} />
+        </button>
+      </div>
+      ${open && html`<nav className="lg:hidden wrap pb-4 flex flex-col gap-1" aria-label="Mobile">
+        ${NAV.map(function (n) {
+          return html`<a key=${n[0]} href=${"#" + n[0]} onClick=${go(n[0])} className=${"nav-link" + (active === n[0] ? " active" : "")} style=${{ fontSize: 16, padding: "10px 12px" }}>${n[1]}</a>`;
+        })}
+      </nav>`}
+    </header>`;
+  }
+
+  /* ---------- hero ---------- */
+  function Hero() {
+    return html`<section id="top" className="relative overflow-hidden" style=${{ paddingBlock: "72px 88px" }}>
+      <div className="glow" style=${{ width: 420, height: 420, background: "var(--accent)", top: -120, right: -80 }}></div>
+      <div className="glow" style=${{ width: 360, height: 360, background: "var(--accent-2)", bottom: -140, left: -100 }}></div>
+      <div className="wrap relative grid gap-12 items-center lg:grid-cols-[1.35fr_1fr]">
+        <div className="min-w-0">
+          <p className="chip"><${Icon} name="Sparkles" size=${14} /> Open to internships and early-career roles</p>
+          <h1 className="mt-6 text-5xl sm:text-6xl font-bold">Hi, I'm <span className="grad-text">Soumyadeep Das.</span></h1>
+          <p className="mt-5 text-xl sm:text-2xl" style=${{ fontFamily: "var(--font-display)", fontWeight: 500, color: "#dbe3f7", lineHeight: 1.3, textWrap: "balance" }}>
+            Where business analytics meets technology.
+          </p>
+          <p className="mt-5 max-w-xl" style=${{ color: "var(--muted)" }}>
+            I'm an MBA Business Analytics student with a Computer Applications background. I enjoy turning complex problems into clear, structured thinking, and I'm building my path in data, business intelligence and AI/ML.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <a href="#experience" className="btn btn-primary" onClick=${function (e) { e.preventDefault(); scrollToId("experience"); }}>Explore My Work <${Icon} name="ArrowRight" size=${18} /></a>
+            <a href="#contact" className="btn btn-ghost" onClick=${function (e) { e.preventDefault(); scrollToId("contact"); }}>Contact Me</a>
+            ${CONFIG.linkedin && html`<a href=${CONFIG.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-ghost" aria-label="LinkedIn profile" style=${{ padding: 12 }}><${LinkedInIcon} size=${20} /></a>`}
+            ${CONFIG.cvUrl && html`<a href=${CONFIG.cvUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost"><${Icon} name="Download" size=${18} /> Download CV</a>`}
+          </div>
+          <p className="mt-8 text-sm" style=${{ color: "var(--muted)" }}>${CONFIG.positioning}</p>
+        </div>
+        <div className="flex justify-center lg:justify-end">
+          <div className="relative" style=${{ width: "min(100%, 320px)", aspectRatio: "1 / 1" }}>
+            <div style=${{ position: "absolute", inset: -2, borderRadius: 28, background: "linear-gradient(140deg, var(--accent), var(--accent-2) 60%, transparent)", opacity: .7 }}></div>
+            <div style=${{ position: "absolute", inset: 0, borderRadius: 26, background: "var(--bg-2)", overflow: "hidden", display: "grid", placeItems: "center", margin: 2, width: "calc(100% - 4px)", height: "calc(100% - 4px)" }}>
+              ${CONFIG.photoUrl
+                ? html`<img src=${CONFIG.photoUrl} alt="Portrait of Soumyadeep Das" style=${{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 15%" }} />`
+                : html`<div className="text-center">
+                    <div className="grad-text" style=${{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 96, lineHeight: 1 }}>SD</div>
+                    <div className="mt-3 text-xs" style=${{ color: "var(--muted)", letterSpacing: ".14em", textTransform: "uppercase" }}>Business × Technology</div>
+                  </div>`}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  }
+
+  /* ---------- sections ---------- */
+  function About() {
+    const facts = [["Now", "MBA, Business Analytics"], ["Before", "BCA, Computer Applications"], ["Focus", "Analytics, BI and AI/ML"]];
+    return html`<section id="about" className="section" style=${{ background: "var(--bg-2)" }}>
+      <div className="wrap grid gap-12 lg:grid-cols-[1.4fr_1fr] items-start">
+        <div className="min-w-0">
+          <${SectionHead} eyebrow="About me" title="Technology and business, learned side by side." />
+          <${Reveal}>
+            <div className="space-y-4" style=${{ color: "#c8d1ea" }}>
+              <p>I completed my Bachelor of Computer Applications at The Heritage Academy, where I built a base in programming and problem solving with C, C++, Java and Python. I'm now pursuing an MBA in Business Analytics at Lovely Professional University to learn how data turns into better business decisions.</p>
+              <p>That mix shapes how I work. I like to understand the technical side of a problem and the business reason it matters. An AI/ML internship at Euphoria GenX gave me practical exposure to how these ideas are applied, and training at BNY introduced me to custody, fund structures and institutional accounting. I've also co-authored a peer-reviewed paper on sources of finance, which sharpened my research and writing.</p>
+              <p>I'm early in my career and keen to learn. I'm looking for internships and entry-level opportunities in business and data analytics, where I can contribute, grow and keep building skills.</p>
+            </div>
+          <//>
+        </div>
+        <${Reveal} delay=${100}>
+          <div className="card p-6 space-y-5">
+            ${facts.map(function (f) {
+              return html`<div key=${f[0]}><p className="eyebrow">${f[0]}</p><p className="mt-1" style=${{ fontWeight: 500 }}>${f[1]}</p></div>`;
+            })}
+            <div><p className="eyebrow">Languages</p>
+              <div className="mt-2 flex flex-wrap gap-2">${["English", "Hindi", "Bengali"].map(function (l) { return html`<span key=${l} className="chip">${l}</span>`; })}</div>
+            </div>
+          </div>
+        <//>
+      </div>
+    </section>`;
+  }
+
+  function Education() {
+    return html`<section id="education" className="section">
+      <div className="wrap">
+        <${SectionHead} eyebrow="Education" title="Two degrees, one analytical mindset." lead="A technical foundation followed by a business-focused master's." />
+        <div className="grid gap-6 md:grid-cols-2">
+          ${EDUCATION.map(function (e, i) {
+            return html`<${Reveal} key=${e.school} delay=${i * 100}>
+              <article className="card p-7 h-full">
+                <div className="flex items-start justify-between gap-4">
+                  <div className="icon-box"><${Icon} name=${e.icon} size=${22} /></div>
+                  <span className="chip">${e.status}</span>
+                </div>
+                <h3 className="mt-5 text-xl font-semibold">${e.degree}</h3>
+                <p className="mt-1" style=${{ color: "var(--accent)", fontWeight: 500 }}>${e.field}</p>
+                <p className="mt-3" style=${{ color: "#dbe3f7" }}>${e.school}</p>
+                <p className="text-sm" style=${{ color: "var(--muted)" }}>${e.years}</p>
+                <p className="mt-4 text-sm" style=${{ color: "var(--muted)" }}>${e.note}</p>
+              </article>
+            <//>`;
+          })}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function Skills() {
+    return html`<section id="skills" className="section" style=${{ background: "var(--bg-2)" }}>
+      <div className="wrap">
+        <${SectionHead} eyebrow="Skills" title="What I bring to the table." lead="Fundamentals I'm actively building on, grouped by area." />
+        <div className="grid gap-6 sm:grid-cols-2">
+          ${SKILLS.map(function (s, i) {
+            return html`<${Reveal} key=${s.title} delay=${(i % 2) * 100} className=${s.wide ? "sm:col-span-2" : ""}>
+              <article className="card p-6 h-full">
+                <div className="flex items-center gap-3">
+                  <div className="icon-box"><${Icon} name=${s.icon} size=${22} /></div>
+                  <h3 className="text-lg font-semibold">${s.title}</h3>
+                </div>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  ${s.items.map(function (it) { return html`<span key=${it} className="chip">${it}</span>`; })}
+                </div>
+              </article>
+            <//>`;
+          })}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function Experience() {
+    return html`<section id="experience" className="section">
+      <div className="wrap">
+        <${SectionHead} eyebrow="Experience and training" title="Practical exposure across AI/ML and financial services." lead="Early-career experience that connects technology with the business world." />
+        <div className="grid gap-6 lg:grid-cols-2">
+          ${EXPERIENCE.map(function (x, i) {
+            return html`<${Reveal} key=${x.org} delay=${i * 100}>
+              <article className="card p-7 h-full">
+                <div className="flex items-start justify-between gap-4">
+                  <div className="icon-box"><${Icon} name=${x.icon} size=${22} /></div>
+                  <span className="chip">${x.tag}</span>
+                </div>
+                <h3 className="mt-5 text-xl font-semibold">${x.org}</h3>
+                <p className="mt-1" style=${{ color: "var(--accent)", fontWeight: 500 }}>${x.role}</p>
+                <p className="mt-4 text-sm" style=${{ color: "var(--muted)" }}>${x.intro}</p>
+                <ul className="mt-5 space-y-2.5">
+                  ${x.points.map(function (p) {
+                    return html`<li key=${p} className="flex gap-3 text-sm" style=${{ color: "#dbe3f7" }}>
+                      <span style=${{ color: "var(--accent)", marginTop: 3, flex: "none" }}><${Icon} name="Check" size=${16} /></span><span>${p}</span></li>`;
+                  })}
+                </ul>
+              </article>
+            <//>`;
+          })}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function Certifications() {
+    return html`<section id="certifications" className="section" style=${{ background: "var(--bg-2)" }}>
+      <div className="wrap">
+        <${SectionHead} eyebrow="Certifications" title="Programming and analytics, certified." lead="A programming diploma plus recent LinkedIn Learning courses in SQL, Tableau and Excel." />
+        <${Reveal}>
+          <article className="card p-7 flex flex-col sm:flex-row gap-6 sm:items-center">
+            <div className="icon-box" style=${{ width: 56, height: 56 }}><${Icon} name="Award" size=${28} /></div>
+            <div className="min-w-0">
+              <h3 className="text-xl font-semibold">Diploma Certification Course</h3>
+              <p className="mt-1" style=${{ color: "var(--muted)" }}>Programming in C, C++, Java and Python</p>
+              <div className="mt-4 flex flex-wrap gap-2">${["C", "C++", "Java", "Python"].map(function (l) { return html`<span key=${l} className="chip">${l}</span>`; })}</div>
+            </div>
+          </article>
+        <//>
+        <div className="mt-6 grid gap-6 md:grid-cols-3">
+          ${COURSES.map(function (c, i) {
+            return html`<${Reveal} key=${c.title} delay=${i * 100}>
+              <article className="card p-6 h-full flex flex-col">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="icon-box"><${Icon} name=${c.icon} size=${22} /></div>
+                  <span className="chip">${c.date}</span>
+                </div>
+                <h3 className="mt-5 text-lg font-semibold">${c.title}</h3>
+                <p className="mt-1 text-sm" style=${{ color: "var(--muted)" }}>LinkedIn Learning · ${c.duration}</p>
+                <div className="mt-4 flex flex-wrap gap-2">${c.skills.map(function (s) { return html`<span key=${s} className="chip">${s}</span>`; })}</div>
+                <a href=${c.file} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm"
+                   style=${{ color: "var(--accent)", textDecoration: "none", fontWeight: 500, marginTop: "auto", paddingTop: 20 }}>
+                  View certificate <${Icon} name="ExternalLink" size=${15} /></a>
+              </article>
+            <//>`;
+          })}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function Projects() {
+    return html`<section id="projects" className="section">
+      <div className="wrap">
+        <${SectionHead} eyebrow="Projects" title="Research project in finance." lead="Academic research that connects my business studies with structured analysis, published in a peer-reviewed journal." />
+        <${Reveal}>
+          <article className="card p-7 grid gap-6 lg:grid-cols-[auto_1fr] lg:items-start">
+            <div className="icon-box" style=${{ width: 56, height: 56 }}><${Icon} name="BookOpen" size=${28} /></div>
+            <div className="min-w-0">
+              <div className="flex flex-wrap gap-2">
+                <span className="chip">Peer-reviewed journal</span>
+                <span className="chip">Volume 10, Issue 10 · Oct 2026</span>
+                <span className="chip">ISSN 2582-3930</span>
+              </div>
+              <h3 className="mt-4 text-xl sm:text-2xl font-semibold">A Study of Sources of Finance with Special Reference to Bharat Electronics Limited (BEL)</h3>
+              <p className="mt-3" style=${{ color: "#dbe3f7" }}>International Journal of Scientific Research in Engineering and Management (IJSREM)</p>
+              <p className="mt-1 text-sm" style=${{ color: "var(--muted)" }}>Co-author · DOI 10.55041/IJSREM68052</p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a href="https://doi.org/10.55041/IJSREM68052" target="_blank" rel="noopener noreferrer" className="btn btn-primary"><${Icon} name="ExternalLink" size=${17} /> View publication</a>
+                <a href="IJSREM_Publication_Certificate.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-ghost"><${Icon} name="Award" size=${17} /> View certificate</a>
+              </div>
+            </div>
+          </article>
+        <//>
+      </div>
+    </section>`;
+  }
+
+  function Interests() {
+    return html`<section id="interests" className="section" style=${{ background: "var(--bg-2)" }}>
+      <div className="wrap">
+        <${SectionHead} eyebrow="Interests" title="Outside of work." />
+        <div className="grid gap-6 md:grid-cols-3">
+          ${INTERESTS.map(function (x, i) {
+            return html`<${Reveal} key=${x.title} delay=${i * 100}>
+              <article className="card p-7 h-full">
+                <div className="icon-box" style=${{ width: 52, height: 52 }}><${Icon} name=${x.icon} size=${26} /></div>
+                <h3 className="mt-5 text-lg font-semibold">${x.title}</h3>
+                <p className="mt-2 text-sm" style=${{ color: "var(--muted)" }}>${x.text}</p>
+              </article>
+            <//>`;
+          })}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function ContactRow({ icon, label, value, href, external, brand }) {
+    const [copied, setCopied] = useState(false);
+    const copy = function () {
+      const done = function () { setCopied(true); setTimeout(function () { setCopied(false); }, 1600); };
+      try { navigator.clipboard.writeText(value).then(done, function () {}); } catch (e) {}
+    };
+    return html`<div className="card p-5 flex items-center gap-4">
+      <div className="icon-box">${brand ? html`<${LinkedInIcon} size=${22} />` : html`<${Icon} name=${icon} size=${22} />`}</div>
+      <div className="min-w-0 flex-1">
+        <p className="eyebrow">${label}</p>
+        ${value
+          ? html`<a href=${href} target=${external ? "_blank" : undefined} rel=${external ? "noopener noreferrer" : undefined}
+               style=${{ color: "var(--fg)", textDecoration: "none", wordBreak: "break-all", fontWeight: 500 }}>${value}</a>`
+          : html`<p style=${{ color: "var(--muted)", fontSize: 14 }}>Add your ${label.toLowerCase()} in CONFIG</p>`}
+      </div>
+      ${value && html`<button onClick=${copy} aria-label=${"Copy " + label} className="btn btn-ghost" style=${{ padding: "8px 12px", fontSize: 13 }}>
+        <${Icon} name=${copied ? "Check" : "Copy"} size=${15} /> ${copied ? "Copied" : "Copy"}</button>`}
+    </div>`;
+  }
+
+  function Contact() {
+    return html`<section id="contact" className="section relative overflow-hidden">
+      <div className="glow" style=${{ width: 380, height: 380, background: "var(--accent-2)", top: -160, right: -100 }}></div>
+      <div className="wrap relative grid gap-12 lg:grid-cols-[1fr_1.1fr] items-start">
+        <${Reveal}>
+          <p className="eyebrow">Contact</p>
+          <h2 className="mt-3 text-3xl sm:text-4xl font-semibold">Let's <span className="grad-text">connect.</span></h2>
+          <p className="mt-4 max-w-md" style=${{ color: "var(--muted)" }}>
+            I'm looking for internships and entry-level roles in business and data analytics. If you're hiring or have an opportunity to share, I'd be glad to hear from you.
+          </p>
+          ${CONFIG.cvUrl && html`<a href=${CONFIG.cvUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-7"><${Icon} name="Download" size=${18} /> Download CV</a>`}
+        <//>
+        <${Reveal} delay=${100}>
+          <div className="space-y-4">
+            <${ContactRow} icon="Mail" label="Email" value=${CONFIG.email} href=${"mailto:" + CONFIG.email} />
+            <${ContactRow} icon="Phone" label="Phone" value=${CONFIG.phone} href=${"tel:" + CONFIG.phone.replace(/\s/g, "")} />
+            <${ContactRow} brand=${true} label="LinkedIn" value=${CONFIG.linkedin} href=${CONFIG.linkedin} external=${true} />
+          </div>
+        <//>
+      </div>
+    </section>`;
+  }
+
+  function Footer() {
+    return html`<footer style=${{ borderTop: "1px solid var(--line)", paddingBlock: 28 }}>
+      <div className="wrap flex flex-wrap items-center justify-between gap-3 text-sm" style=${{ color: "var(--muted)" }}>
+        <span>© 2026 Soumyadeep Das</span>
+        <a href="#top" onClick=${function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }} style=${{ color: "var(--muted)", textDecoration: "none" }}>Back to top ↑</a>
+      </div>
+    </footer>`;
+  }
+
+  function App() {
+    return html`<${React.Fragment}>
+      <${Navbar} />
+      <main>
+        <${Hero} /><${About} /><${Education} /><${Skills} /><${Experience} /><${Certifications} /><${Projects} /><${Interests} /><${Contact} />
+      </main>
+      <${Footer} />
+    <//>`;
+  }
+
+  ReactDOM.createRoot(document.getElementById("root")).render(h(Boundary, null, h(App)));
+})();
+</script>
